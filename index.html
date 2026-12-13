@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Matthew Wahila • Apps</title>
-<meta name="description" content="Explore apps by Matthew Wahila, including Plotlines, a workspace for planning and writing novels.">
+<meta name="description" content="Plan a novel with Plotlines or explore municipal and election boundaries in Broome County, NY, with Broome Explorer.">
 <style>
 *{box-sizing:border-box}body{margin:auto;width:min(90%,1120px);background:#faf9f4;color:#192f29;font:17px/1.55 Arial,sans-serif}header,footer,nav,a{display:flex;align-items:center;gap:14px}header,footer{justify-content:space-between;padding:26px 0;border-bottom:1px solid #ced4cb}a{color:inherit;text-decoration:none;font-weight:bold}nav{gap:30px;font-size:15px}a:hover{text-decoration:underline}b{background:#193f34;color:white;border-radius:50%;padding:10px;font:italic bold 21px Georgia}h1,h2{font:normal clamp(52px,7vw,92px)/1.04 Georgia;letter-spacing:-.055em;margin:0}em{color:#377561}h1{margin:66px 0 52px}article+article{margin-top:30px}article{display:grid;grid-template-columns:46% 54%;background:#e6ede2;border-radius:26px;overflow:hidden}section{padding:clamp(28px,4vw,60px);align-self:center}small{font:bold 12px monospace;letter-spacing:.13em;color:#38604e}h2{font-size:58px;margin:18px 0}p{color:#40554d;max-width:43ch}section a{background:#193f34;color:white;border-radius:40px;width:fit-content;padding:14px 24px;margin-top:30px}section a:hover{background:#32715c}svg{width:100%;height:100%;min-height:375px;background:#153e34}footer{border:0;font-size:14px}dialog{border:0;border-radius:22px;padding:35px;width:min(90%,480px);background:#faf9f4;color:inherit}dialog::backdrop{background:#102d28aa}button{cursor:pointer;background:#193f34;color:white;border:0;padding:12px 24px;border-radius:30px}nav button{background:none;color:inherit;font:inherit;font-weight:bold;padding:0}nav button:hover{text-decoration:underline}
 @media(max-width:760px){article{display:flex;flex-direction:column-reverse}svg{min-height:0;height:auto}section{width:100%}nav{gap:12px}header{font-size:14px}header a{gap:6px}h1{margin:40px 0}b{font-size:16px}}
+#broome{background:#f6e9d4}#broome svg{background:#234257}#broome h2{font-size:clamp(38px,4.3vw,54px)}#broome a{background:#234257}
 </style>
 <header id="top"><a href="#top"><b>MW</b> Matthew Wahila</a><nav><a href="#apps">Apps</a><button onclick="document.querySelector('dialog').showModal()">About</button></nav></header>
 <main><h1>Apps by <em>Matthew Wahila</em></h1>
@@ -32,7 +33,32 @@
 <path fill="#ed8752" d="M351 326l24-9v68l-12-9-12 15Z"/>
 <path stroke="#183f34" stroke-width="3" fill="none" d="M248 123q10-2 16 7 3-11 15-14M278 101q7 0 11 6 4-8 11-9"/>
 </svg></article>
+<article id="broome">
+<section><small>INTERACTIVE MAP · NEW YORK</small>
+<h2>Broome Explorer</h2>
+<p>Where does your town end, and how do election districts line up with town borders? Explore municipal and election boundaries across Broome County, NY.</p>
+<a href="https://mwahila.github.io/BroomeExplorer/">Explore the map <span aria-hidden="true">↗</span></a></section>
+<svg viewBox="0 0 600 440" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#39576b"/></pattern>
+<clipPath id="fold"><path d="M73 149L225 104 375 149 527 104V309L375 354 225 309 73 354Z"/></clipPath>
+</defs>
+<rect width="600" height="440" fill="url(#grid)"/>
+<g clip-path="url(#fold)">
+<rect width="600" height="440" fill="#ffe7ae"/>
+<path fill="#92c6a6" d="M0 0H277L160 209 0 218ZM600 180L409 245 328 440H600Z"/>
+<path fill="#efac70" d="M280 0H600V180L409 245 240 201ZM0 440V320L184 250 252 440Z"/>
+<path stroke="#fff6dc" stroke-width="10" fill="none" d="M0 218L240 201 409 245 600 180M277 0L160 209 252 440M409 245L328 440M0 320L184 250"/>
+<path stroke="#417684" stroke-width="3" stroke-dasharray="8 6" fill="none" d="M118 80L148 273 295 246 320 400M416 50L451 278 565 300"/>
+<path stroke="#4798b2" stroke-width="21" fill="none" d="M30 240Q125 320 219 264T368 230T563 130"/>
+<path fill="#234257" opacity=".15" d="M225 104L375 149V354L225 309Z"/>
+</g>
+<path fill="none" stroke="#fff6dc" stroke-width="7" stroke-linejoin="round" d="M73 149L225 104 375 149 527 104V309L375 354 225 309 73 354Z"/>
+<ellipse cx="310" cy="233" rx="32" ry="9" fill="#234257" opacity=".32"/>
+<path fill="#ce503a" stroke="#fff6dc" stroke-width="6" d="M310 228Q247 157 247 122A63 63 0 1 1 373 122Q373 157 310 228Z"/>
+<circle cx="310" cy="122" r="24" fill="#fff6dc"/>
+</svg></article>
 </div></main>
 <footer><a href="https://github.com/mwahila">GitHub · @mwahila ↗</a><a href="#top">Back to top ↑</a></footer>
-<dialog><h2>About me</h2><p>I’m Matthew Wahila. I built Plotlines to keep the moving parts of a novel together, from early character ideas to finished chapters.</p><form method="dialog"><button>Close</button></form></dialog>
+<dialog><h2>About me</h2><p>I’m Matthew Wahila. I built Plotlines for writers planning a novel and Broome Explorer for people who want to understand how local boundaries fit together in Broome County, New York.</p><form method="dialog"><button>Close</button></form></dialog>
 </html>
