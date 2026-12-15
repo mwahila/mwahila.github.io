@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" type="image/png" href="favicon.png">
   
-<header id="top"><a href="#top"><h2>Apps <b>&nbsp;BY&nbsp;&nbsp;&nbsp;</b> <em>Matt Wahila</em></h2></a><nav><a href="#apps">Apps</a><button onclick="document.querySelector('dialog').showModal()">About</button></nav></header>
+<header id="top"><a href="#top"><h2>Apps <b>&nbsp;BY&nbsp;&nbsp;&nbsp;</b> <em>Matt Wahila</em></h2></a><nav><a href="#apps">Apps</a><a href="#past-projects">Past Projects</a><button onclick="document.querySelector('dialog').showModal()">About</button></nav></header>
 <p></p>
 <div id="apps">
 
@@ -61,7 +61,44 @@
 <circle cx="310" cy="122" r="24" fill="#fff6dc"/>
 </svg></article>
 
+<section id="past-projects" aria-labelledby="projects-title">
+  <h2 id="projects-title">Past Projects</h2>
+  <div class="projects">
+    <article class="project">
+      <small>TRACKING SAMPLES &amp; DATA</small>
+      <h3>PiperLab Sample Database</h3>
+      <p>I built a MySQ-based database system with web-based UI for tracking research samples and data. The system was designed to be database structure agnostic so the database could shift and evolve without requiring rewrites of the UI.</p>
+      <details>
+        <summary>How the records connected</summary>
+        <ul>
+          <li>Tables in the database could be made to have different linking relationships depending on the needs of the research group; one-to-one, one-to-many, many-to-many.</li>
+          <li>Researchers could add and edit entries, search across the linked tables using any of the fields withing the linked tables, and even upload data files through the browser.</li>
+          <li>The database was accessed through the use of personal user accounts with varying levels of read/write access protected using an encrypted login system.
+          <li>I built the adaptable interface with HTML, PHP, and JavaScript. MySQL stored the records and the links between them.</li>
+        </ul>
+      </details>
+    </article>
+    <article class="project">
+      <small>IGOR PRO TOOLSET</small>
+      <h3>Wahila Package</h3>
+      <p>I wrote a set of Igor Pro tools with graphical UI's for condensed matter physicists. The package automates recurring data processing steps for spectroscopists that use Igor Pro for data analysis.</p>
+      <details>
+        <summary>Included analysis tools</summary>
+        <ul>
+          <li>Prepare density functional theory (DFT) results for comparison with experimental spectra by weighting orbital contributions by photoionization cross section and broadening to match experimental resolution.</li>
+          <li>Automatically generate Tauc plots from optical transmission and reflection spectra on a trnasparent thin film to estimate the material’s optical band gap.</li>
+          <li>Automatically subtract various backgrounds from X-ray photoelectron spectroscopy (XPS) spectra, includign Tougaard and Shirley background functions.</li>
+          <li>Built-in periodic table that automatically adds selected elemental reference lines to plots of XPS spectra for easy elemental identification.</li>
+          <li>Functions for automatically normalizing data, creating waterfall plots, convoluting waves, etc.</lio>
+          <li>Automated data loading and energy calibration processes.</li>
+          <li>Built-in graphical calculator I coded for fun.</li>
+        </ul>
+      </details>
+    </article>
+  </div>
+</section>
 
+  
 </div></main>
 
 <footer><a href="https://github.com/mwahila">GitHub ↗</a><a href="https://scholar.google.com/citations?user=Lsz9wFQAAAAJ">Google Scholar ↗</a><a href="https://www.linkedin.com/in/mattwahila/">LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>
