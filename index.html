@@ -64,6 +64,7 @@
 <section id="past-projects" aria-labelledby="projects-title">
   <h2 id="projects-title">Past Projects</h2>
   <div class="projects">
+    
     <article class="project">
       <small>TRACKING SAMPLES &amp; DATA</small>
       <h3>PiperLab Sample Database</h3>
@@ -91,6 +92,7 @@
         </ul>
       </details>
     </article>
+    
     <article class="project">
       <small>DATA ANALYSIS &amp; PROCESSING</small>
       <h3>Wahila's Igor Pro Package</h3>
@@ -118,6 +120,35 @@
         </ul>
       </details>
     </article>
+
+    <article class="project vsm">
+      <small>INSTRUMENT CONTROL &amp; DATA COLLECTION</small>
+      <h3>VSM Control Interface</h3>
+      <p>As an undergraduate, I built a LabVIEW control interface for a Lake Shore Vibrating Sample Magnetometer (VSM). I used it to study how the magnetic moment of Heusler alloys changed with the applied magnetic field and temperature.</p>
+      <div class="screenshots">
+        <a href="images/vsm-settings.png" target="_blank" rel="noopener" aria-label="Instrument settings (open full image in a new tab)">
+          <img src="images/vsm-settings.png" width="936" height="741" loading="lazy" alt="Sample range, maximum field strength and measurement time constant">
+          <span>Instrument settings ↗</span>
+        </a>
+        <a href="images/vsm-hysteresis.png" target="_blank" rel="noopener" aria-label="Hysteresis loop (open full image in a new tab)">
+          <img src="images/vsm-hysteresis.png" width="936" height="741" loading="lazy" alt="Field limits, sampling rate and a plot of magnetic moment against applied field">
+          <span>Hysteresis loop ↗</span>
+        </a>
+        <a href="images/vsm-temperature.png" target="_blank" rel="noopener" aria-label="Temperature sweep (open full image in a new tab)">
+          <img src="images/vsm-temperature.png" width="935" height="742" loading="lazy" alt="Temperature readout, measurement table and graph for a temperature sweep">
+          <span>Temperature sweep ↗</span>
+        </a>
+      </div>
+      <details>
+        <summary>Measurement controls</summary>
+        <ul>
+          <li>The front panel communicated with the VSM controller over GPIB and let researchers set the measurement range and recording rate.</li>
+          <li>For a hysteresis loop, researchers could set the field limits and number of readings, then run the sweep automatically.</li>
+          <li>The temperature sweep recorded measurements at different temperatures. Researchers could review the readings and save the formatted data to a file.</li>
+        </ul>
+      </details>
+    </article>
+    
   </div>
 </section>
   
