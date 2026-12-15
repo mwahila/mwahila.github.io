@@ -270,3 +270,44 @@ nav button:hover {
     flex-wrap: wrap;
   }
 }
+
+/* Past project screenshots */
+.screenshots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 6px 0 18px;
+}
+.screenshots a {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 6px;
+  background: #faf9f4;
+  color: #193f34;
+  border: 1px solid #193f3426;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.screenshots a:hover, .screenshots a:focus-visible {
+  background: white;
+  border-color: #377561;
+}
+.screenshots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #eff0ed;
+  border-radius: 7px;
+}
+.screenshots span {
+  display: block;
+  padding: 9px 4px 4px;
+}
+@media (max-width: 460px) {
+  .screenshots { grid-template-columns: 1fr; }
+  .screenshots img { aspect-ratio: auto; }
+}
