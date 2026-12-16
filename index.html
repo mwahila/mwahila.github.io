@@ -68,7 +68,7 @@
     <article class="project">
       <small>TRACKING SAMPLES &amp; DATA</small>
       <h3>PiperLab Sample Database</h3>
-      <p>I built a MySQL database system with web-based UI for tracking research samples and data. The UI was designed to be database structure agnostic so the database could shift and evolve without requiring any code rewrites.</p>
+      <p>I built a MySQL database with web-based UI for tracking research samples and data. The UI was designed to be database structure agnostic so the database could shift and evolve without requiring any code rewrites.</p>
       <div class="screenshots">
         <a href="images/database-directory.png" target="_blank" rel="noopener" aria-label="Database directory (open full image in a new tab)">
           <img src="images/database-directory.png" width="629" height="467" loading="lazy" alt="PiperLab navigation for samples, experiments, calculations and files">
@@ -150,7 +150,7 @@
     <article class="project">
       <small>INSTRUMENT CONTROL &amp; DATA COLLECTION</small>
       <h3>VSM Control Interface</h3>
-      <p>As an undergraduate, I built a LabVIEW control interface for a Lake Shore Vibrating Sample Magnetometer (VSM). I used it to study how the magnetic moment of Heusler alloys changed with the applied magnetic field and temperature.</p>
+      <p>As an undergraduate, I built a LabVIEW control interface for a Lake Shore Vibrating Sample Magnetometer (VSM). I used it to study how the magnetic moment of Heusler alloys.</p>
       <div class="screenshots">
         <a href="images/vsm-settings.png" target="_blank" rel="noopener" aria-label="Instrument settings (open full image in a new tab)">
           <img src="images/vsm-settings.png" width="936" height="741" loading="lazy" alt="Sample range, maximum field strength, and measurement time constant">
@@ -164,9 +164,10 @@
       <details>
         <summary>Measurement controls</summary>
         <ul>
-          <li>The front panel communicated with the VSM controller over GPIB and let researchers set the measurement range and recording rate.</li>
-          <li>For a hysteresis loop, researchers could set the field limits and number of readings, then run the sweep automatically.</li>
-          <li>The temperature sweep recorded measurements at different temperatures. Researchers could review the readings and save the formatted data to a file.</li>
+          <li>The front panel communicated with the VSM controller rack over GPIB and let users set scan parameters (range, field strength, recording rate, etc).</li>
+          <li>For a hysteresis loop, users could set the magnetic field limits and number of readings, then run the sweep automatically.</li>
+          <li>The temperature sweep recorded measurements taken at different temperatures, calibrated manually using a thermocouple in an ice bath.</li>
+          <li>Users could review the readings and save the formatted data to a file.</li>
         </ul>
       </details>
     </article>
