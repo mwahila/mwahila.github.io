@@ -231,7 +231,7 @@ nav button:hover {
       background-color: #e6ede2 !important;
     }
     &:nth-child(3n-3) {
-      background-color: #c5e3ff !important;
+      background-color: #e3f1ff !important;
     }
 }
 .project + .project {
